@@ -8,11 +8,11 @@
 
 <h3 align="center">机器眼里的路口<br><sub>What the machine sees</sub></h3>
 
-<a href="https://elaina10172004.github.io/#drive"><img src="assets/junction.webp" width="100%" align="top" alt="画里的小魔女坐在黄色敞篷车上；画立起来变成立体的路口，再被一条金线扫成线框，几十条线从噪声里流出来，最后只留一条"></a>
+<a href="https://elaina10172004.github.io/#drive"><picture><source media="(prefers-color-scheme: dark)" type="image/heic-sequence" srcset="assets/safari/junction-night.avif"><source type="image/heic-sequence" srcset="assets/safari/junction-day.avif"><source media="(prefers-color-scheme: dark)" type="image/avif" srcset="assets/junction-night.avif"><source type="image/avif" srcset="assets/junction-day.avif"><img src="assets/junction.webp" width="100%" align="top" alt="画里的小魔女坐在黄色敞篷车上；画立起来变成立体的路口，再被一条金线扫成线框，几十条线从噪声里流出来，最后只留一条"></picture></a>
 
 <h3 align="center">去那颗星，走哪条路？<br><sub>Which way to that star?</sub></h3>
 
-<a href="https://elaina10172004.github.io/#map"><img src="assets/city.webp" width="100%" align="top" alt="镜头从路口升上去，穿过云层看见整座城；一次搜索从左下角铺开，找到去右上角那颗星的路"></a>
+<a href="https://elaina10172004.github.io/#map"><picture><source media="(prefers-color-scheme: dark)" type="image/heic-sequence" srcset="assets/safari/city-night.avif"><source type="image/heic-sequence" srcset="assets/safari/city-day.avif"><source media="(prefers-color-scheme: dark)" type="image/avif" srcset="assets/city-night.avif"><source type="image/avif" srcset="assets/city-day.avif"><img src="assets/city.webp" width="100%" align="top" alt="镜头从路口升上去，穿过云层看见整座城；一次搜索从左下角铺开，找到去右上角那颗星的路"></picture></a>
 
 <h3 align="center">提过的 PR<br><sub>Pull requests</sub></h3>
 
