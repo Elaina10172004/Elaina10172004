@@ -8,7 +8,7 @@
 
 <h3 align="center">一个路口，再拉远，就是车辆路径问题<br><sub>One junction. Zoom out, and it’s a vehicle routing problem.</sub></h3>
 
-<a href="https://elaina10172004.github.io/#drive"><picture><source media="(prefers-color-scheme: dark)" type="image/heic-sequence" srcset="assets/safari/drive-night.avif"><source type="image/heic-sequence" srcset="assets/safari/drive-day.avif"><source media="(prefers-color-scheme: dark)" type="image/avif" srcset="assets/drive-night.avif"><source type="image/avif" srcset="assets/drive-day.avif"><img src="assets/drive.webp" width="100%" align="top" alt="画里的小魔女坐在黄色敞篷车上；画立起来变成立体的路口，再被一条金线扫成线框，几十条线从噪声里流出来，最后只留一条。绿灯亮了，车开出去，镜头穿过云层升到整座城的上空，一次搜索从左下角铺开，找到去右上角那颗星的路"></picture></a>
+<a href="https://elaina10172004.github.io/#drive"><picture><source media="(prefers-color-scheme: dark)" type="image/heic-sequence" srcset="assets/safari/drive-night.avif"><source type="image/heic-sequence" srcset="assets/safari/drive-day.avif"><source media="(prefers-color-scheme: dark)" type="image/avif" srcset="assets/drive-night.avif"><source type="image/avif" srcset="assets/drive-day.avif"><img src="assets/drive.webp" width="100%" align="top" alt="画里的小魔女坐在黄色敞篷车上；画立起来变成立体的路口，再被一条金线扫成线框，几十条线从噪声里流出来，最后只留一条。绿灯亮了，车开出去，镜头穿过云层升到整座城的上空，车在右上角停下，一次搜索从它身边铺开，找到去左下角那颗星的路"></picture></a>
 
 <br>
 
